@@ -5,8 +5,8 @@
   "main": "main.js",
   "scripts": {
     "test": "mocha --recursive --timeout 10000",
-    "start": "node main.js",
-    "build": "tsc"
+    "start": "node init && node main.js",
+    "build": "node init && tsc"
   },
   "author": "frangoteam <info@frangoteam.org>",
   "license": "MIT",

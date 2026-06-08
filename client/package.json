@@ -10,11 +10,11 @@
   },
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "start:lan": "ng serve --host 0.0.0.0 --disable-host-check",
+    "start": "node init && ng serve",
+    "start:lan": "node init && ng serve --host 0.0.0.0 --disable-host-check",
     "demo": "ng serve -c demo",
     "client": "ng serve -c client",
-    "build": "ng build",
+    "build": "node init && ng build",
     "lint": "ng lint",
     "e2e": "ng e2e"
   },

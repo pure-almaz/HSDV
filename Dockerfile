@@ -1,7 +1,7 @@
 # --- STAGE 1: Angular Client Builder ---
 FROM node:18-bookworm AS client-builder
 WORKDIR /usr/src/app/client
-COPY client/package*.json ./
+COPY client/package.json ./
 RUN npm install --no-audit --no-fund
 COPY client/ ./
 RUN npm run build -- --configuration production
@@ -21,7 +21,7 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 # Install Server dependencies
-COPY server/package*.json ./server/
+COPY server/package.json ./server/
 WORKDIR /usr/src/app/FUXA/server
 RUN npm install --no-audit --no-fund
 RUN npm prune --production
