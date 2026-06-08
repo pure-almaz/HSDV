@@ -168,3 +168,21 @@ a.mat-mdc-icon-button .mat-mdc-focus-indicator {
   left: calc(50% - 15px) !important;  /* center for 30px */
   border-radius: 50%;
 }
+
+/* --- Modern UI Additions --- */
+button, a, .mat-mdc-list-item, .mat-mdc-menu-item, .my-form-field input, .my-form-field mat-select {
+  transition: all 0.2s ease-in-out !important;
+}
+
+.mat-mdc-dialog-container .mdc-dialog__surface {
+  border-radius: 12px !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6) !important;
+}
+
+.mat-mdc-button, .mat-mdc-raised-button, .mat-mdc-outlined-button {
+  border-radius: 8px !important;
+}
+
+.my-form-field input, .my-form-field mat-select, .my-form-field textarea {
+  border-radius: 6px !important;
+}
